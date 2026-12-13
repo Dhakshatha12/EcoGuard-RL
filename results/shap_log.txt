@@ -1,0 +1,15 @@
+tariff_now          0.1064
+required_rate       0.1017
+mode_turbo          0.0601
+motor_speed         0.0481
+time_of_day         0.0361
+tariff_next_hour    0.0334
+prev_duty           0.0316
+motor_current       0.0314
+remaining_demand    0.0220
+motor_temp          0.0125
+ambient_temp        0.0120
+bus_voltage         0.0000
+guardrail_active    0.0000
+dtype: float64
+expected value (mean duty): 0.54

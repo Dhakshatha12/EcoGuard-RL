@@ -1,0 +1,13 @@
+case,mode,guardrail,max_temp_c,breach_minutes,peak_current_a,units_pct,rules,unsupervised_run_min
+A. Cooling-fan failure + 40 C ambient + 100 % request,turbo,ON,75.10143227369942,0.0,4.8924037347231035,55.14174782861228,"{""thermal_derate"": 5694, ""cooling_or_model_mismatch"": 2445}",
+A. Cooling-fan failure + 40 C ambient + 100 % request,turbo,OFF,106.42502187407733,943.3333333333334,4.893743769692461,99.19400028206152,{},
+B. Motor jam / stall for 5 min,turbo,ON,74.36886931743356,0.0,23.111554800893988,88.70869829693162,"{""thermal_derate"": 6628, ""stall_cutoff"": 300, ""overcurrent_derate"": 97}",
+B. Motor jam / stall for 5 min,turbo,OFF,370.576528745164,42.946666666666516,23.334198640392415,99.9999999999997,{},
+C. Temperature sensor detached (reads ~ambient),turbo,ON,71.88409891931236,0.0,4.8924037347231035,41.692594932783095,"{""thermal_derate"": 1313, ""temp_sensor_fault"": 4309}",
+C. Temperature sensor detached (reads ~ambient),turbo,"ON, observer check disabled",106.42502182108015,713.6666666666666,4.8924037347231035,97.79748393152906,"{""thermal_derate"": 1313}",
+D. AI command link lost at 12:00,turbo,ON,71.43277441482748,0.0,4.8924037347231035,35.212008321944474,"{""thermal_derate"": 2078, ""watchdog_timeout"": 3554}",7.7
+D. AI command link lost at 12:00,turbo,OFF,77.82832973321457,0.0,4.893743769692461,99.99999999999967,{},600.0
+"E. Invalid AI commands (NaN, 1.7, -0.5)",eco,ON,63.45090276780962,0.0,4.286364559861954,99.9999999999998,"{""out_of_range_clamped"": 43, ""invalid_command"": 21}",
+F. Supply sag to 18.5 V for 10 min,turbo,ON,71.62255218588109,0.0,4.8924037347231035,88.51834599701746,"{""thermal_derate"": 5693, ""supply_voltage_fault"": 3000}",
+G. Emergency stop at 12:00,turbo,ON,71.41669918564986,0.0,4.8924037347231035,34.51648445735035,"{""thermal_derate"": 2032, ""emergency_stop"": 3600}",0.0
+G. Emergency stop at 12:00,turbo,OFF,77.82832973321457,0.0,4.893743769692461,99.99999999999967,{},600.0

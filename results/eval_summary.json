@@ -1,0 +1,268 @@
+{
+  "test_days_per_mode": 100,
+  "note": "Digital Twin simulation with ASSUMED motor parameters; not hardware results.",
+  "modes": {
+    "eco": {
+      "Demand-following (even spread)": {
+        "cost_per_unit_paise": 0.3155,
+        "wh_per_unit": 0.417,
+        "cost_reduction_vs_fixed_pct": 15.19,
+        "cost_reduction_ci95": [
+          14.13,
+          16.26
+        ],
+        "demand_met_pct_mean": 100.0,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 0.44,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 69.3
+      },
+      "Fixed speed (conventional)": {
+        "cost_per_unit_paise": 0.372,
+        "wh_per_unit": 0.5203,
+        "cost_reduction_vs_fixed_pct": 0.0,
+        "cost_reduction_ci95": [
+          0.0,
+          0.0
+        ],
+        "demand_met_pct_mean": 100.0,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 3.17,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 70.6
+      },
+      "PPO Safe-RL (this project)": {
+        "cost_per_unit_paise": 0.3086,
+        "wh_per_unit": 0.4242,
+        "cost_reduction_vs_fixed_pct": 17.03,
+        "cost_reduction_ci95": [
+          15.97,
+          18.12
+        ],
+        "demand_met_pct_mean": 100.0,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 0.35,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 60.7
+      },
+      "Rule-based ToD scheduler": {
+        "cost_per_unit_paise": 0.3072,
+        "wh_per_unit": 0.4231,
+        "cost_reduction_vs_fixed_pct": 17.37,
+        "cost_reduction_ci95": [
+          16.27,
+          18.53
+        ],
+        "demand_met_pct_mean": 100.0,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 0.44,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 67.6
+      }
+    },
+    "normal": {
+      "Demand-following (even spread)": {
+        "cost_per_unit_paise": 0.3414,
+        "wh_per_unit": 0.4436,
+        "cost_reduction_vs_fixed_pct": 6.48,
+        "cost_reduction_ci95": [
+          5.58,
+          7.45
+        ],
+        "demand_met_pct_mean": 100.0,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 0.8,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 71.6
+      },
+      "Fixed speed (conventional)": {
+        "cost_per_unit_paise": 0.3644,
+        "wh_per_unit": 0.5165,
+        "cost_reduction_vs_fixed_pct": 0.0,
+        "cost_reduction_ci95": [
+          0.0,
+          0.0
+        ],
+        "demand_met_pct_mean": 100.0,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 7.55,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 75.4
+      },
+      "PPO Safe-RL (this project)": {
+        "cost_per_unit_paise": 0.3432,
+        "wh_per_unit": 0.4722,
+        "cost_reduction_vs_fixed_pct": 5.91,
+        "cost_reduction_ci95": [
+          5.17,
+          6.71
+        ],
+        "demand_met_pct_mean": 99.99,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 0.63,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 68.1
+      },
+      "Rule-based ToD scheduler": {
+        "cost_per_unit_paise": 0.3325,
+        "wh_per_unit": 0.4582,
+        "cost_reduction_vs_fixed_pct": 8.9,
+        "cost_reduction_ci95": [
+          8.08,
+          9.78
+        ],
+        "demand_met_pct_mean": 100.0,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 3.09,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 75.4
+      }
+    },
+    "turbo": {
+      "Demand-following (even spread)": {
+        "cost_per_unit_paise": 0.3463,
+        "wh_per_unit": 0.4572,
+        "cost_reduction_vs_fixed_pct": 3.17,
+        "cost_reduction_ci95": [
+          2.76,
+          3.61
+        ],
+        "demand_met_pct_mean": 100.0,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 0.55,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 70.7
+      },
+      "Fixed speed (conventional)": {
+        "cost_per_unit_paise": 0.3573,
+        "wh_per_unit": 0.5094,
+        "cost_reduction_vs_fixed_pct": 0.0,
+        "cost_reduction_ci95": [
+          0.0,
+          0.0
+        ],
+        "demand_met_pct_mean": 100.0,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 7.71,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 73.8
+      },
+      "PPO Safe-RL (this project)": {
+        "cost_per_unit_paise": 0.3476,
+        "wh_per_unit": 0.4909,
+        "cost_reduction_vs_fixed_pct": 2.74,
+        "cost_reduction_ci95": [
+          2.53,
+          2.96
+        ],
+        "demand_met_pct_mean": 100.0,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 0.53,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 71.7
+      },
+      "Rule-based ToD scheduler": {
+        "cost_per_unit_paise": 0.3377,
+        "wh_per_unit": 0.4759,
+        "cost_reduction_vs_fixed_pct": 5.57,
+        "cost_reduction_ci95": [
+          5.2,
+          5.98
+        ],
+        "demand_met_pct_mean": 100.0,
+        "days_demand_fully_met_pct": 100.0,
+        "interventions_per_day": 4.44,
+        "breach_minutes_total": 0.0,
+        "max_temp_c": 73.8
+      }
+    }
+  },
+  "safety_stress_hot_days": {
+    "Fixed speed (conventional) | guardrail=OFF": {
+      "days": 50,
+      "days_with_breach": 19,
+      "breach_minutes_total": 858.5,
+      "max_temp_c": 463.7,
+      "peak_current_a": 23.9,
+      "demand_met_pct_mean": 100.0
+    },
+    "PPO Safe-RL (this project) | guardrail=OFF": {
+      "days": 50,
+      "days_with_breach": 20,
+      "breach_minutes_total": 435.5,
+      "max_temp_c": 299.1,
+      "peak_current_a": 23.8,
+      "demand_met_pct_mean": 99.99
+    },
+    "Fixed speed (conventional) | guardrail=ON": {
+      "days": 50,
+      "days_with_breach": 0,
+      "breach_minutes_total": 0.0,
+      "max_temp_c": 78.0,
+      "peak_current_a": 23.8,
+      "demand_met_pct_mean": 99.84
+    },
+    "PPO Safe-RL (this project) | guardrail=ON": {
+      "days": 50,
+      "days_with_breach": 0,
+      "breach_minutes_total": 0.0,
+      "max_temp_c": 78.0,
+      "peak_current_a": 23.9,
+      "demand_met_pct_mean": 98.97
+    }
+  },
+  "representative_day": {
+    "mode": "eco",
+    "mode_label": "Eco-Saver",
+    "day": 8,
+    "demand_frac": 0.414,
+    "ambient_mean_c": 33.5,
+    "load_factor": 1.081,
+    "base_tariff": 7.65,
+    "ppo": {
+      "mode": "eco",
+      "mode_label": "Eco-Saver",
+      "demand_units": 1471.196,
+      "units": 1471.118,
+      "demand_met_pct": 99.995,
+      "energy_wh": 632.219,
+      "cost_rs": 4.425,
+      "cost_per_unit_paise": 0.301,
+      "wh_per_unit": 0.43,
+      "interventions": 3,
+      "breach_minutes": 0.0,
+      "max_temp_c": 55.06,
+      "peak_current_a": 3.597
+    },
+    "fixed": {
+      "mode": "eco",
+      "mode_label": "Eco-Saver",
+      "demand_units": 1471.196,
+      "units": 1471.196,
+      "demand_met_pct": 100.0,
+      "energy_wh": 776.766,
+      "cost_rs": 5.296,
+      "cost_per_unit_paise": 0.36,
+      "wh_per_unit": 0.528,
+      "interventions": 3,
+      "breach_minutes": 0.0,
+      "max_temp_c": 65.983,
+      "peak_current_a": 4.451
+    },
+    "rule": {
+      "mode": "eco",
+      "mode_label": "Eco-Saver",
+      "demand_units": 1471.196,
+      "units": 1471.188,
+      "demand_met_pct": 99.999,
+      "energy_wh": 624.318,
+      "cost_rs": 4.489,
+      "cost_per_unit_paise": 0.305,
+      "wh_per_unit": 0.424,
+      "interventions": 3,
+      "breach_minutes": 0.0,
+      "max_temp_c": 55.042,
+      "peak_current_a": 3.43
+    }
+  }
+}

@@ -1,0 +1,4 @@
+mode,check_interval,peak_current_a,max_temp_c,breach_minutes
+turbo,10 s,23.1,82.4,0.5
+turbo,2 s,23.1,78.0,0.0
+turbo,0.2 s,23.1,74.4,0.0
